@@ -1,0 +1,92 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container{
+  max-width: 1200px;
+  margin: 20px auto;
+}
+nav .container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+.logo{
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+.links{
+  display: flex;
+  gap: 60px;
+  list-style: none;
+}
+.links li a{
+  text-decoration: none;
+  color: black;
+}
+.btn{
+  display: flex;
+  gap: 30px;
+}
+.btn1{
+  font-size: 18px;
+  font-weight: 800;
+  border: none;
+  background-color: white;
+}
+.btn2{
+font-size: 18px;
+  font-weight: 600;
+  padding: 5px 15px;
+  background-color: #FF9800;
+  border: none;
+  border-radius: 10px;
+}
+.hero .container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hero-info h1{
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+.hero-info p{
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+.but{
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+.but1{
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  background-color: white;
+  color: #03A9F4;
+}
+.but2{
+  background-color: #03A9F4;
+  padding: 5px 15px;
+  border-radius: 10px;
+   font-size: 16px;
+  font-weight: 500;
+  border: none;
+  color: white;
+}
+
+.modal{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  background-color: rgba(26, 26, 26, 0.507);
+  width: 100%;
+  height: 100vh;
+  justify-content: center;
+}
